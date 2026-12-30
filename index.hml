@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Thị Ngọc Hân | E-Portfolio HUS</title>
+  <script src="https://tailwindcss.com"></script>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>body{font-family:'Plus Jakarta Sans',sans-serif;scroll-behavior:smooth}</style>
+</head>
+<body class="bg-emerald-50/40 text-slate-800 antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-emerald-100">
+    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+      <span class="font-extrabold text-emerald-700 tracking-tight text-lg">NGỌC HÂN <span class="text-slate-400 font-normal">| HUS</span></span>
+      <nav class="flex gap-6 text-sm font-semibold text-slate-600">
+        <a href="#gioi-thieu" class="hover:text-emerald-600">Giới thiệu</a>
+        <a href="#du-an" class="hover:text-emerald-600">6 Bài thực hành</a>
+        <a href="#tong-ket" class="hover:text-emerald-600">Tổng kết</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="gioi-thieu" class="max-w-5xl mx-auto px-5 pt-14 pb-12">
+    <div class="bg-gradient-to-br from-emerald-600 via-teal-600 to-cyan-700 rounded-3xl p-8 md:p-12 text-white shadow-xl shadow-emerald-200/60 flex flex-col md:flex-row items-center gap-8">
+      <div class="w-28 h-28 md:w-36 md:h-36 rounded-2xl bg-white/15 backdrop-blur border border-white/30 flex items-center justify-center text-4xl font-extrabold shrink-0 shadow-inner">
+        NH
+      </div>
+      <div class="text-center md:text-left">
+        <span class="inline-block px-3 py-1 rounded-full bg-white/20 text-xs font-semibold tracking-wider uppercase mb-3">E-Portfolio • Nhập môn Công nghệ số & AI</span>
+        <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-2">Nguyễn Thị Ngọc Hân</h1>
+        <p class="text-emerald-100 font-medium mb-4">MSV: <strong class="text-white">26002146</strong> • Ngành Khoa học Môi trường • ĐH Khoa học Tự nhiên – ĐHQGHN (HUS)</p>
+        <p class="text-sm md:text-base text-emerald-50/90 leading-relaxed max-w-2xl">
+          Xin chào! Mình là sinh viên năm nhất chuyên ngành Khoa học Môi trường. Trang web này lưu giữ hành trình rèn luyện kỹ năng số, tư duy phân tích dữ liệu học thuật và ứng dụng trí tuệ nhân tạo có trách nhiệm vào nghiên cứu và bảo vệ môi trường bền vững.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="du-an" class="max-w-5xl mx-auto px-5 py-10">
+    <div class="mb-8">
+      <h2 class="text-2xl font-extrabold text-slate-900">Hành trình 6 Tuần Thực hành</h2>
+      <p class="text-slate-500 text-sm mt-1">Bấm vào từng thẻ để mở trực tiếp báo cáo PDF chi tiết.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"><div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-700">TUẦN 01</span>
+          <h3 class="font-bold text-lg text-slate-900 mt-3 mb-2">Quản lý Tệp & Thư mục</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">Tổ chức cây thư mục khoa học trên Windows, chuẩn hóa quy tắc đặt tên file dữ liệu học tập và thực địa.</p>
+        </div>
+        <a href="tuan1.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition">Xem báo cáo PDF →</a>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-teal-100 text-teal-700">TUẦN 02</span>
+          <h3 class="font-bold text-lg text-slate-900 mt-3 mb-2">Đánh giá Học liệu Vi nhựa</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">Tra cứu và thẩm định độ tin cậy của 10 tài liệu khoa học về ô nhiễm vi nhựa theo tiêu chuẩn học thuật.</p>
+        </div>
+        <a href="tuan2.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition">Xem báo cáo PDF →</a>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-cyan-100 text-cyan-700">TUẦN 03</span>
+          <h3 class="font-bold text-lg text-slate-900 mt-3 mb-2">Kỹ năng Viết Prompt AI</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">Xây dựng cấu trúc câu lệnh tối ưu để khai thác AI hỗ trợ tóm tắt tài liệu, phân tích và ôn tập hiệu quả.</p>
+        </div>
+        <a href="tuan3.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition">Xem báo cáo PDF →</a>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-700">TUẦN 04</span>
+          <h3 class="font-bold text-lg text-slate-900 mt-3 mb-2">Hợp tác Trực tuyến Nhóm</h3><p class="text-sm text-slate-600 leading-relaxed mb-5">Điều phối tiến độ Nhóm 09 qua Trello, Google Docs và Microsoft Teams đảm bảo minh bạch, đúng hạn.</p>
+        </div>
+        <a href="tuan4.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition">Xem báo cáo PDF →</a>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-teal-100 text-teal-700">TUẦN 05</span>
+          <h3 class="font-bold text-lg text-slate-900 mt-3 mb-2">Infographic Sáng tạo với AI</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">Ứng dụng công cụ AI tạo sinh thiết kế ấn phẩm truyền thông trực quan về bảo vệ thị lực trong kỷ nguyên số.</p>
+        </div>
+        <a href="tuan5.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition">Xem báo cáo PDF →</a>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-emerald-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold px-2.5 py-1 rounded-lg bg-cyan-100 text-cyan-700">TUẦN 06</span>
+          <h3 class="font-bold text-lg text-slate-900 mt-3 mb-2">Sử dụng AI Có trách nhiệm</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">Thực hành liêm chính học thuật, kiểm chứng nguồn tin, bảo mật dữ liệu và trích dẫn AI đúng quy định.</p>
+        </div>
+        <a href="tuan6.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition">Xem báo cáo PDF →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tong-ket" class="max-w-5xl mx-auto px-5 py-10">
+    <div class="bg-white rounded-3xl p-8 border border-emerald-100 shadow-sm">
+      <h2 class="text-xl font-extrabold text-slate-900 mb-3">Tổng kết & Định hướng</h2>
+      <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+        Qua học phần Nhập môn Công nghệ số và Ứng dụng AI, mình đã làm chủ quy trình quản lý dữ liệu khoa học, khai thác công cụ số thông minh và giữ vững nguyên tắc liêm chính học thuật. Đây sẽ là nền tảng vững chắc giúp mình ứng dụng công nghệ hiện đại vào nghiên cứu chuyên sâu ngành Khoa học Môi trường trong tương lai.
+      </p>
+    </div>
+  </section>
+
+  <footer class="text-center text-xs text-slate-400 py-8">© 2026 Nguyễn Thị Ngọc Hân (26002146) • Khoa học Môi trường – HUS
+  </footer>
+
+</body>
+</html>
