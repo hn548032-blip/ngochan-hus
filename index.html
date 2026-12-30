@@ -3,248 +3,118 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nguyễn Thị Ngọc Hân | E-Portfolio Khoa học Môi trường - HUS</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Nguyễn Thị Ngọc Hân | E-Portfolio HUS</title>
+  <script src="https://cdm.tailwindcss.com"></script>
   <link href="https://googleapis.com" rel="stylesheet">
-  <style>body{font-family:'Plus Jakarta Sans',sans-serif;scroll-behavior:smooth}</style>
+  <style>body{font-family:'Plus Jakarta Sans',sans-serif;scroll-behavior:smooth}h1,h2,h3{font-family:'Playfair Display',serif}</style>
 </head>
-<body class="bg-[#FAF7F2] text-stone-800 antialiased">
+<body class="bg-[#FAF7F2] text-stone-800 antialiased text-sm leading-relaxed">
 
-  <!-- Thanh điều hướng -->
-  <header class="sticky top-0 z-50 bg-[#FAF7F2]/90 backdrop-blur-md border-b border-stone-200/80">
+  <header class="sticky top-0 z-50 bg-[#FAF7F2]/95 backdrop-blur border-b border-stone-200">
     <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
-      <a href="#" class="font-extrabold text-stone-900 tracking-tight text-base md:text-lg">
-        NGUYỄN THỊ NGỌC HÂN <span class="text-amber-800 font-normal">• HUS</span>
-      </a>
-      <nav class="hidden md:flex gap-7 text-sm font-semibold text-stone-600">
-        <a href="#gioi-thieu" class="hover:text-amber-900 transition">Giới thiệu</a>
-        <a href="#du-an" class="hover:text-amber-900 transition">Dự án 6 tuần</a>
-        <a href="#san-pham" class="hover:text-amber-900 transition">Minh chứng</a>
-        <a href="#luu-tru" class="hover:text-amber-900 transition">Kho PDF</a>
-        <a href="#tong-ket" class="hover:text-amber-900 transition">Tổng kết</a>
+      <a href="#" class="font-extrabold text-stone-900 text-base">NGỌC HÂN <span class="text-amber-800 font-normal">| HUS PORTFOLIO</span></a>
+      <nav class="hidden md:flex gap-6 text-xs font-bold uppercase tracking-wider text-stone-600">
+        <a href="#gioi-thieu" class="hover:text-amber-900">Giới thiệu</a>
+        <a href="#lo-trinh" class="hover:text-amber-900">Định hướng & Sở thích</a>
+        <a href="#du-an" class="hover:text-amber-900">6 Dự án</a>
+        <a href="#luu-tru" class="hover:text-amber-900">Kho PDF</a>
+        <a href="#tong-ket" class="hover:text-amber-900">Tổng kết</a>
       </nav>
     </div>
   </header>
 
-  <!-- 1. Phần Giới thiệu (Bố cục sang trọng, giọng văn riêng cho Khoa học Môi trường) -->
-  <section id="gioi-thieu" class="max-w-5xl mx-auto px-5 pt-12 pb-10">
-    <div class="bg-white rounded-3xl p-8 md:p-12 border border-stone-200/90 shadow-sm">
-      <div class="grid md:grid-cols-12 gap-8 items-center">
-        <div class="md:col-span-4 flex flex-col items-center">
-          <img src="avatar.jpg" alt="Nguyễn Thị Ngọc Hân" onerror="this.src='https://placehold.co'" class="w-48 h-48 md:w-56 md:h-56 rounded-3xl object-cover border-4 border-[#F3ECE1] shadow-md" />
-          <span class="mt-4 px-4 py-1.5 rounded-full bg-[#F3ECE1] text-amber-950 text-xs font-bold tracking-wide">
-            MSV: 26002146 • Khóa QH.2026
-          </span>
+  <section id="gioi-thieu" class="max-w-5xl mx-auto px-5 pt-10 pb-6">
+    <div class="bg-white rounded-3xl p-8 md:p-10 border border-stone-200 shadow-sm grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-4 flex flex-col items-center text-center">
+        <img src="avatar.jpg" alt="Nguyễn Thị Ngọc Hân" onerror="this.src='https://placehold.co'" class="w-48 h-48 rounded-3xl object-cover border-4 border-[#F3ECE1] shadow-md" />
+        <span class="mt-4 px-4 py-1.5 rounded-full bg-[#F3ECE1] text-amber-950 text-xs font-bold">MSV: 26002146 • Khóa QH.2026</span>
+      </div>
+      <div class="md:col-span-8">
+        <p class="text-xs font-extrabold uppercase tracking-widest text-amber-800 mb-2">E-Portfolio • Nhập môn Công nghệ số & Ứng dụng AI</p>
+        <h1 class="text-3xl md:text-4xl font-extrabold text-stone-900 mb-2">Nguyễn Thị Ngọc Hân</h1>
+        <p class="text-stone-600 font-semibold text-base mb-4">Sinh viên Ngành Khoa học Môi trường • ĐH Khoa học Tự nhiên – ĐHQGHN (HUS)</p>
+        <p class="text-stone-600 mb-3">Xin chào thầy cô và các bạn! Mình là <strong class="text-stone-900">Nguyễn Thị Ngọc Hân</strong>, sinh viên chuyên ngành <strong class="text-stone-900">Khoa học Môi trường</strong> tại HUS. Với niềm yêu thích khám phá quy luật tự nhiên và trăn trở trước các vấn đề ô nhiễm nguồn nước, vi nhựa và biến đổi khí hậu, mình luôn chủ động kết hợp kiến thức khoa học cơ bản với <strong class="text-stone-900">dữ liệu số, GIS và trí tuệ nhân tạo (AI)</strong> để nâng cao hiệu quả học tập và nghiên cứu.
+        </p>
+        <p class="text-stone-600">
+          Trang E-Portfolio này lưu giữ trọn vẹn <strong class="text-stone-900">6 dự án thực hành</strong> xuyên suốt học phần — phản ánh hành trình rèn luyện từ quản trị dữ liệu khoa học, thẩm định học liệu chuẩn CRAAP, viết câu lệnh Prompt tối ưu đến hợp tác nhóm trực tuyến và ứng dụng AI có trách nhiệm.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="lo-trinh" class="max-w-5xl mx-auto px-5 py-6 space-y-6">
+    <div class="bg-white rounded-3xl p-8 border border-stone-200 shadow-sm">
+      <span class="text-amber-800 font-bold text-xs uppercase tracking-widest">Tầm nhìn chuyên ngành</span>
+      <h2 class="text-2xl font-extrabold text-stone-900 mt-1 mb-3">Định hướng Khoa học Môi trường & Lộ trình Phát triển</h2>
+      <p class="text-stone-600 mb-6">
+        Mình định hướng phát triển chuyên sâu theo hướng <strong class="text-stone-900">ứng dụng công nghệ số và phân tích dữ liệu vào đánh giá tác động môi trường và quản lý tài nguyên bền vững</strong>, tập trung vào quan trắc chất lượng nước, đánh giá ô nhiễm vi nhựa và bản đồ số GIS.
+      </p>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="bg-[#FAF7F2] rounded-2xl p-5 border border-stone-200">
+          <span class="text-xs font-extrabold text-amber-900">01. NĂM 1 – NĂM 2</span>
+          <h3 class="font-bold text-base text-stone-900 mt-1 mb-2">Nền tảng & Kỹ năng Số</h3>
+          <p class="text-stone-600">Nắm vững cơ sở hóa học, sinh thái tại HUS; thành thạo quản trị dữ liệu, tra cứu học liệu quốc tế và khai thác AI có trách nhiệm.</p>
         </div>
+        <div class="bg-[#FAF7F2] rounded-2xl p-5 border border-stone-200">
+          <span class="text-xs font-extrabold text-amber-900">02. NĂM 3 – NĂM 4</span>
+          <h3 class="font-bold text-base text-stone-900 mt-1 mb-2">Thực địa & Phân tích GIS</h3>
+          <p class="text-stone-600">Tham gia nhóm nghiên cứu sinh viên về vi nhựa và quan trắc nước; làm chủ phần mềm bản đồ GIS, thống kê số liệu và thực tập chuyên ngành.</p>
+        </div><div class="bg-[#FAF7F2] rounded-2xl p-5 border border-stone-200">
+          <span class="text-xs font-extrabold text-amber-900">03. SAU TỐT NGHIỆP</span>
+          <h3 class="font-bold text-base text-stone-900 mt-1 mb-2">Chuyên viên Môi trường</h3>
+          <p class="text-stone-600">Trở thành chuyên viên tư vấn đánh giá tác động môi trường (ĐTM) hoặc nghiên cứu viên ứng dụng công nghệ xanh phục vụ phát triển bền vững.</p>
+        </div>
+      </div>
+    </div>
 
-        <div class="md:col-span-8 text-center md:text-left">
-          <p class="text-xs font-extrabold uppercase tracking-widest text-amber-800 mb-2">
-            E-Portfolio • Học phần Nhập môn Công nghệ số & Ứng dụng AI
-          </p>
-          <h1 class="text-3xl md:text-5xl font-extrabold text-stone-900 tracking-tight mb-3">
-            Nguyễn Thị Ngọc Hân
-          </h1>
-          <p class="text-stone-600 font-semibold text-base md:text-lg mb-5">
-            Sinh viên Ngành Khoa học Môi trường • Trường Đại học Khoa học Tự nhiên – ĐHQGHN (HUS)
-          </p>
-
-          <div class="space-y-3.5 text-sm md:text-base text-stone-600 leading-relaxed mb-6">
-            <p>Chào mọi người! Mình là <strong class="text-stone-900">Ngọc Hân</strong>, cô gái mang niềm đam mê với những con số quan trắc, hệ sinh thái tự nhiên và các giải pháp bảo vệ môi trường bền vững tại <strong class="text-stone-900">HUS</strong>. Nếu trước đây nhắc đến ngành Môi trường người ta thường chỉ nghĩ đến những chuyến đi thực địa lấy mẫu nước hay đo đạc ngoài trời, thì ngày nay <strong class="text-stone-900">dữ liệu số và trí tuệ nhân tạo (AI)</strong> chính là "trợ thủ đắc lực" giúp người làm khoa học phân tích xu hướng ô nhiễm nhanh hơn, trực quan hơn và chính xác hơn.
-            </p>
-            <p>
-              Hồ sơ học tập điện tử này là nơi mình gói ghém trọn vẹn <strong class="text-stone-900">6 dự án thực hành</strong> xuyên suốt học phần — từ việc rèn tư duy sắp xếp dữ liệu khoa học, sàng lọc 10 nghiên cứu quốc tế về vi nhựa, làm chủ kỹ thuật đặt câu lệnh AI cho đến phối hợp nhóm từ xa và giữ vững đạo đức học thuật trong kỷ nguyên số.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
-            <div class="bg-[#FAF7F2] rounded-2xl p-4 border border-stone-200/80">
-              <div class="text-xs text-amber-800 font-semibold">Mối quan tâm</div>
-              <div class="font-bold text-stone-900 text-sm mt-1">Ô nhiễm Vi nhựa & Phân tích GIS</div>
-            </div>
-            <div class="bg-[#FAF7F2] rounded-2xl p-4 border border-stone-200/80">
-              <div class="text-xs text-amber-800 font-semibold">Thế mạnh số</div>
-              <div class="font-bold text-stone-900 text-sm mt-1">Thẩm định CRAAP, Prompt & Canva</div>
-            </div>
-            <div class="bg-[#FAF7F2] rounded-2xl p-4 border border-stone-200/80">
-              <div class="text-xs text-amber-800 font-semibold">Định hướng</div>
-              <div class="font-bold text-stone-900 text-sm mt-1">Chuyên viên Quản lý Tài nguyên</div>
-            </div>
-          </div>
+    <div class="bg-white rounded-3xl p-8 border border-stone-200 shadow-sm">
+      <span class="text-amber-800 font-bold text-xs uppercase tracking-widest">Góc cá nhân</span>
+      <h2 class="text-2xl font-extrabold text-stone-900 mt-1 mb-4">Sở thích & Nguồn cảm hứng Sống xanh</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-[#FAF7F2] rounded-2xl p-4 border border-stone-200">
+          <h3 class="font-bold text-base text-stone-900 mb-1.5">🌿 Sống xanh & Thiên nhiên</h3>
+          <p class="text-stone-600">Đi dã ngoại quan sát hệ thực vật, chăm sóc cây xanh tại góc học tập và thực hành lối sống giảm rác thải nhựa dùng một lần.</p>
+        </div>
+        <div class="bg-[#FAF7F2] rounded-2xl p-4 border border-stone-200">
+          <h3 class="font-bold text-base text-stone-900 mb-1.5">📚 Đọc Sách Khoa học</h3>
+          <p class="text-stone-600">Tìm đọc sách phổ biến khoa học về biến đổi khí hậu, sinh thái học và các công nghệ xử lý ô nhiễm mới trên thế giới.</p>
+        </div>
+        <div class="bg-[#FAF7F2] rounded-2xl p-4 border border-stone-200">
+          <h3 class="font-bold text-base text-stone-900 mb-1.5">🎨 Thiết kế Infographic</h3>
+          <p class="text-stone-600">Chuyển hóa dữ liệu khoa học khô khan thành các ấn phẩm đồ họa trực quan, sinh động trên Canva kết hợp AI.</p>
+        </div>
+        <div class="bg-[#FAF7F2] rounded-2xl p-4 border border-stone-200">
+          <h3 class="font-bold text-base text-stone-900 mb-1.5">📸 Nhiếp ảnh & Nhật ký</h3>
+          <p class="text-stone-600">Ghi lại những khoảnh khắc bình yên của cảnh quan thiên nhiên và viết nhật ký chiêm nghiệm sau mỗi chuyến đi thực tế.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. Danh mục 6 Dự án Thực hành (Lưới 2 cột sang trọng y hệt bản mẫu + Kỹ năng đạt được) -->
-  <section id="du-an" class="max-w-5xl mx-auto px-5 py-10">
-    <div class="mb-8">
-      <span class="text-amber-800 font-bold text-xs uppercase tracking-widest">Nhật ký học tập</span>
-      <h2 class="text-2xl md:text-3xl font-extrabold text-stone-900 mt-1">Hành trình 6 Tuần Thực hành & Kỹ năng Tích lũy</h2>
-      <p class="text-stone-600 text-sm md:text-base mt-1.5">Tóm tắt quy trình thực hiện, công cụ sử dụng và năng lực cốt lõi đạt được qua từng tuần học.</p>
-    </div><div class="grid md:grid-cols-2 gap-6">
-      <!-- Tuần 1 -->
-      <div class="bg-white rounded-3xl p-7 border border-stone-200/90 shadow-sm flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3ECE1] text-amber-950">TUẦN 01</span>
-            <span class="text-xs text-stone-400 font-semibold">Windows Explorer</span>
-          </div>
-          <h3 class="font-bold text-xl text-stone-900 mb-2.5">Quản lý Tệp & Cấu trúc Thư mục Khoa học</h3>
-          <p class="text-sm text-stone-600 leading-relaxed mb-4">
-            Quy hoạch cây thư mục phân cấp 3 tầng cho năm học 2026–2027 và chuẩn hóa quy tắc đặt tên tệp không dấu kèm MSV <code>26002146</code>, giúp lưu trữ dữ liệu học tập và thực địa gọn gàng, truy xuất tức thì.
-          </p>
-          <div class="bg-[#FAF7F2] rounded-2xl p-4 mb-5 border border-stone-200/70">
-            <div class="text-xs font-bold text-amber-950 uppercase mb-1.5">✨ Kỹ năng đạt được:</div>
-            <ul class="text-xs text-stone-700 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Tư duy tổ chức, phân tầng dữ liệu khoa học theo vòng đời học phần.</li>
-              <li>Kỹ năng chuẩn hóa tên tệp (Naming Convention) & quản lý phiên bản.</li>
-            </ul>
-          </div>
-        </div>
-        <a href="tuan1.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-stone-900 hover:bg-amber-950 text-white text-sm font-semibold transition">Xem báo cáo Tuần 01 (PDF) →</a>
-      </div>
-
-      <!-- Tuần 2 -->
-      <div class="bg-white rounded-3xl p-7 border border-stone-200/90 shadow-sm flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3ECE1] text-amber-950">TUẦN 02</span>
-            <span class="text-xs text-stone-400 font-semibold">Google Scholar & CRAAP</span>
-          </div>
-          <h3 class="font-bold text-xl text-stone-900 mb-2.5">Tra cứu & Thẩm định 10 Học liệu Vi nhựa</h3>
-          <p class="text-sm text-stone-600 leading-relaxed mb-4">
-            Sử dụng toán tử tìm kiếm nâng cao thu thập 10 bài báo nghiên cứu về ô nhiễm vi nhựa trong môi trường nước và chấm điểm độ tin cậy theo 5 tiêu chí chuẩn học thuật CRAAP.
-          </p>
-          <div class="bg-[#FAF7F2] rounded-2xl p-4 mb-5 border border-stone-200/70">
-            <div class="text-xs font-bold text-amber-950 uppercase mb-1.5">✨ Kỹ năng đạt được:</div>
-            <ul class="text-xs text-stone-700 space-y-1 list-disc list-inside leading-relaxed"><li>Kỹ năng tìm kiếm học thuật bằng từ khóa chuyên ngành & toán tử Boolean.</li>
-              <li>Tư duy phản biện, đánh giá uy tín tạp chí và loại bỏ nguồn tin sai lệch.</li>
-            </ul>
-          </div>
-        </div>
-        <a href="tuan2.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-stone-900 hover:bg-amber-950 text-white text-sm font-semibold transition">Xem báo cáo Tuần 02 (PDF) →</a>
-      </div>
-
-      <!-- Tuần 3 -->
-      <div class="bg-white rounded-3xl p-7 border border-stone-200/90 shadow-sm flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3ECE1] text-amber-950">TUẦN 03</span>
-            <span class="text-xs text-stone-400 font-semibold">Prompt Engineering</span>
-          </div>
-          <h3 class="font-bold text-xl text-stone-900 mb-2.5">Kỹ thuật Viết Câu lệnh (Prompt) Tối ưu cùng AI</h3>
-          <p class="text-sm text-stone-600 leading-relaxed mb-4">
-            Xây dựng cấu trúc câu lệnh 4 thành phần (Vai trò – Bối cảnh – Nhiệm vụ – Định dạng) để khai thác AI tóm tắt tài liệu khoa học môi trường và tạo bộ đề ôn tập chuyên sâu.
-          </p>
-          <div class="bg-[#FAF7F2] rounded-2xl p-4 mb-5 border border-stone-200/70">
-            <div class="text-xs font-bold text-amber-950 uppercase mb-1.5">✨ Kỹ năng đạt được:</div>
-            <ul class="text-xs text-stone-700 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Kỹ năng thiết kế Prompt rõ ràng, kiểm soát chặt chẽ đầu ra của AI.</li><!-- Tuần 4 -->
-      <div class="bg-white rounded-3xl p-7 border border-stone-200/90 shadow-sm flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3ECE1] text-amber-950">TUẦN 04</span>
-            <span class="text-xs text-stone-400 font-semibold">Trello • Docs • MS Teams</span>
-          </div>
-          <h3 class="font-bold text-xl text-stone-900 mb-2.5">Hợp tác Trực tuyến & Quản trị Tiến độ Nhóm 09</h3>
-          <p class="text-sm text-stone-600 leading-relaxed mb-4">Điều phối công việc Nhóm 09 qua bảng Kanban trên Trello, họp thảo luận trên Microsoft Teams và đồng soạn thảo báo cáo theo thời gian thực trên Google Docs.</p>
-          <div class="bg-[#FAF7F2] rounded-2xl p-4 mb-5 border border-stone-200/70">
-            <div class="text-xs font-bold text-amber-950 uppercase mb-1.5">✨ Kỹ năng đạt được:</div>
-            <ul class="text-xs text-stone-700 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Kỹ năng quản lý dự án nhóm từ xa minh bạch, đúng hạn qua Trello.</li>
-              <li>Kỹ năng đồng soạn thảo đám mây, phân quyền và giao tiếp số hiệu quả.</li>
-            </ul>
-          </div>
-        </div>
-        <a href="tuan4.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-stone-900 hover:bg-amber-950 text-white text-sm font-semibold transition">Xem báo cáo Tuần 04 (PDF) →</a>
-      </div>
-
-      <!-- Tuần 5 -->
-      <div class="bg-white rounded-3xl p-7 border border-stone-200/90 shadow-sm flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3ECE1] text-amber-950">TUẦN 05</span>
-            <span class="text-xs text-stone-400 font-semibold">Canva & AI Design</span>
-          </div>
-          <h3 class="font-bold text-xl text-stone-900 mb-2.5">Thiết kế Infographic Truyền thông Bảo vệ Thị lực</h3>
-          <p class="text-sm text-stone-600 leading-relaxed mb-4">Kết hợp AI chắt lọc nội dung y khoa (quy tắc 20-20-20) cùng công cụ đồ họa Canva để sáng tạo ấn phẩm truyền thông trực quan giúp sinh viên bảo vệ mắt khi học tập số.</p>
-          <div class="bg-[#FAF7F2] rounded-2xl p-4 mb-5 border border-stone-200/70">
-            <div class="text-xs font-bold text-amber-950 uppercase mb-1.5">✨ Kỹ năng đạt được:</div>
-            <ul class="text-xs text-stone-700 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Kỹ năng trực quan hóa thông tin dài thành đồ họa súc tích, dễ nhớ.</li><li>Tư duy bố cục, phân cấp thị giác và phối màu hài hòa trên Canva.</li>
-            </ul>
-          </div>
-        </div>
-        <a href="tuan5.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-stone-900 hover:bg-amber-950 text-white text-sm font-semibold transition">Xem báo cáo Tuần 05 (PDF) →</a>
-      </div>
-
-      <!-- Tuần 6 -->
-      <div class="bg-white rounded-3xl p-7 border border-stone-200/90 shadow-sm flex flex-col justify-between">
-        <div>
-          <div class="flex items-center justify-between mb-3">
-            <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3ECE1] text-amber-950">TUẦN 06</span>
-            <span class="text-xs text-stone-400 font-semibold">Responsible AI</span>
-          </div>
-          <h3 class="font-bold text-xl text-stone-900 mb-2.5">Sử dụng AI Có Trách nhiệm & Liêm chính Học thuật</h3>
-          <p class="text-sm text-stone-600 leading-relaxed mb-4">Phân tích rủi ro "ảo giác thông tin" (Hallucination), bảo mật dữ liệu và xây dựng bộ 5 nguyên tắc ứng xử đạo đức khi sử dụng AI hỗ trợ nghiên cứu khoa học tại đại học.</p>
-          <div class="bg-[#FAF7F2] rounded-2xl p-4 mb-5 border border-stone-200/70">
-            <div class="text-xs font-bold text-amber-950 uppercase mb-1.5">✨ Kỹ năng đạt được:</div>
-            <ul class="text-xs text-stone-700 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Kỹ năng kiểm chứng chéo nguồn tin (Fact-checking), phát hiện lỗi sai AI.</li>
-              <li>Ý thức giữ vững liêm chính học thuật, bảo mật và trích dẫn AI minh bạch.</li>
-            </ul>
-          </div>
-        </div>
-        <a href="tuan6.pdf" target="_blank" class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-stone-900 hover:bg-amber-950 text-white text-sm font-semibold transition">Xem báo cáo Tuần 06 (PDF) →</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="san-pham" class="max-w-5xl mx-auto px-5 py-8">
-    <div class="mb-7">
-      <span class="text-amber-800 font-bold text-xs uppercase tracking-widest">Trưng bày trực quan</span>
-      <h2 class="text-2xl md:text-3xl font-extrabold text-stone-900 mt-1">Sản phẩm & Minh chứng Hoạt động</h2>
+  <section id="du-an" class="max-w-5xl mx-auto px-5 py-6">
+    <div class="mb-6">
+      <span class="text-amber-800 font-bold text-xs uppercase tracking-widest">Nhật ký dự án</span>
+      <h2 class="text-2xl font-extrabold text-stone-900 mt-1">Hành trình 6 Tuần Thực hành & Kỹ năng Đạt được</h2>
     </div>
     <div class="grid md:grid-cols-2 gap-6">
-      <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/90 shadow-sm">
-        <img src="infographic.jpg" alt="Infographic Tuần 5" onerror="this.src='https://placehold.co'" class="w-full h-64 object-cover" />
-        <div class="p-6">
-          <span class="text-xs font-bold text-amber-800 uppercase">Sản phẩm Tuần 05</span>
-          <h3 class="font-bold text-lg text-stone-900 mt-1">Infographic Truyền thông Bảo vệ Thị lực</h3><p class="text-sm text-stone-600 mt-1">Thiết kế đồ họa trực quan kết hợp AI tạo sinh nội dung và Canva.</p>
+      <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm flex flex-col justify-between">
+        <div><div class="flex justify-between mb-2"><span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3ECE1] text-amber-950">TUẦN 01</span><span class="text-xs text-stone-400 font-semibold">Windows Explorer</span></div>
+          <h3 class="font-bold text-lg text-stone-900 mb-2">Quản lý Tệp & Cấu trúc Thư mục Khoa học</h3>
+          <p class="text-stone-600 mb-3">Quy hoạch cây thư mục phân cấp 3 tầng năm học 2026–2027 (<code>2026-2027_DaiHoc_NguyenThiNgocHan</code>) và chuẩn hóa quy tắc đặt tên tệp không dấu kèm MSV 26002146.</p>
+          <div class="bg-[#FAF7F2] rounded-2xl p-3.5 mb-4 border border-stone-200 text-xs text-stone-700 space-y-1">
+            <div class="font-bold text-amber-950 uppercase">✨ Kỹ năng đạt được:</div>
+            <p>• Tổ chức, phân tầng dữ liệu khoa học theo từng học phần.</p>
+            <p>• Chuẩn hóa quy tắc đặt tên tệp (Naming Convention) & quản lý phiên bản.</p>
+          </div>
         </div>
+        <a href="tuan1.pdf" target="_blank" class="w-full py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-amber-950 text-white font-semibold text-center transition">Xem báo cáo Tuần 01 (PDF) →</a>
       </div>
-      <div class="bg-white rounded-3xl overflow-hidden border border-stone-200/90 shadow-sm">
-        <img src="hoatdong.jpg" alt="Hoạt động nhóm 09" onerror="this.src='https://placehold.co'" class="w-full h-64 object-cover" />
-        <div class="p-6">
-          <span class="text-xs font-bold text-amber-800 uppercase">Hoạt động Tuần 04</span>
-          <h3 class="font-bold text-lg text-stone-900 mt-1">Quản trị Tiến độ Nhóm 09 trên Môi trường Số</h3>
-          <p class="text-sm text-stone-600 mt-1">Điều phối nhiệm vụ minh bạch qua Trello Kanban, Google Docs và MS Teams.</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section id="luu-tru" class="max-w-5xl mx-auto px-5 py-8">
-    <div class="bg-stone-900 rounded-3xl p-8 md:p-10 text-white shadow-sm">
-      <h2 class="text-2xl font-extrabold mb-2">Kho Lưu trữ Báo cáo Thực hành (PDF)</h2>
-      <p class="text-stone-300 text-sm mb-6">Bấm trực tiếp vào từng tệp bên dưới để xem toàn văn báo cáo chi tiết của từng tuần.</p>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
-        <a href="tuan1.pdf" target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition"><span class="font-semibold text-sm">📄 Tuần 01: Quản lý Tệp</span><span class="text-xs bg-amber-700 px-2.5 py-1 rounded-lg font-bold">Mở PDF</span></a>
-        <a href="tuan2.pdf" target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition"><span class="font-semibold text-sm">📄 Tuần 02: Học liệu Vi nhựa</span><span class="text-xs bg-amber-700 px-2.5 py-1 rounded-lg font-bold">Mở PDF</span></a>
-        <a href="tuan3.pdf" target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition"><span class="font-semibold text-sm">📄 Tuần 03: Kỹ năng Prompt</span><span class="text-xs bg-amber-700 px-2.5 py-1 rounded-lg font-bold">Mở PDF</span></a>
-        <a href="tuan4.pdf" target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition"><span class="font-semibold text-sm">📄 Tuần 04: Hợp tác Nhóm 09</span><span class="text-xs bg-amber-700 px-2.5 py-1 rounded-lg font-bold">Mở PDF</span></a>
-        <a href="tuan5.pdf" target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition"><span class="font-semibold text-sm">📄 Tuần 05: Infographic AI</span><span class="text-xs bg-amber-700 px-2.5 py-1 rounded-lg font-bold">Mở PDF</span></a><a href="tuan6.pdf" target="_blank" class="flex items-center justify-between p-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/10 transition"><span class="font-semibold text-sm">📄 Tuần 06: AI Có trách nhiệm</span><span class="text-xs bg-amber-700 px-2.5 py-1 rounded-lg font-bold">Mở PDF</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="tong-ket" class="max-w-5xl mx-auto px-5 py-8">
-    <div class="bg-white rounded-3xl p-8 md:p-10 border border-stone-200/90 shadow-sm">
-      <span class="text-amber-800 font-bold text-xs uppercase tracking-widest">Chiêm nghiệm cuối học phần</span>
-      <h2 class="text-2xl md:text-3xl font-extrabold text-stone-900 mt-1 mb-4">Tổng kết & Giá trị Đúc kết</h2>
-      <div class="space-y-4 text-stone-600 text-sm md:text-base leading-relaxed">
-        <p>Học phần <strong class="text-stone-900">Nhập môn Công nghệ số và Ứng dụng AI</strong> đã mang lại cho mình sự thay đổi rõ rệt từ việc dùng máy tính theo thói quen sang làm chủ công nghệ số một cách bài bản, khoa học. Thông qua 6 dự án thực hành, mình đã tích lũy được trọn bộ năng lực từ quản trị dữ liệu cá nhân, thẩm định học liệu chuẩn CRAAP, thiết kế câu lệnh Prompt tối ưu cho đến điều phối làm việc nhóm trực tuyến.</p>
-        <p>Điều tâm đắc nhất mình rút ra chính là <strong class="text-stone-900">tư duy làm chủ công nghệ</strong>: Trí tuệ nhân tạo là cánh tay nối dài giúp tăng tốc độ nghiên cứu và khơi nguồn sáng tạo, nhưng tính xác thực, đạo đức học thuật và góc nhìn phản biện của người làm khoa học luôn giữ vai trò quyết định.</p>
-      </div>
-    </div>
-  </section>
+      <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between mb-2"><span class="text-xs font-extrabold px-3 py-1 rounded-full bg-[#F3ECE1] text-amber-950">TUẦN 02</span><span class="text-xs text-stone-400 font-semibold">Google Scholar & CRAAP</span></div>
+          <h3 class="font-bold text-lg text-stone-900 mb-2">Tra cứu & Thẩm định 10 Học liệu Vi nhựa</h3>
+          <p class="text-stone-600 mb-3">Sử dụng toán tử tìm kiếm Boolean trên Google Scholar thu thập 10 bài báo nghiên cứu về ô nhiễm vi nhựa trong môi trường nước và chấm điểm độ tin cậy theo 5 tiêu chí CRAAP.</p>
+          <div class="bg-[#FAF7F2] rounded-2xl p-3.5 mb-4 border border-stone-200 text-xs text-stone-700 space-y-1">
+            <div class="font-bold text-amber-950 uppercase">✨ Kỹ năng đạt được:</div>
+            <p>• Tìm kiếm học thuật nâng cao bằng từ khóa chuyên ngành & toán tử.</p>
